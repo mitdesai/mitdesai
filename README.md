@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 # Hey there 👋 – Mit Desai’s GitHub
 
-Welcome! This is where you’ll find my latest experiments, open-source work, and random projects from my adventures as a Staff Data Engineer at Visa, building cool things with Kubernetes and AI.
+Welcome! This is where you’ll find my latest experiments, open-source work, and random projects from my adventures as a Staff GenAI/Data Engineer at Visa, building cool things with Kubernetes and GenAI.
 
 ### Who am I?
 
